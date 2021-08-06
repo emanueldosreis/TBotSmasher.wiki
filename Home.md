@@ -30,9 +30,12 @@ Now you are ready to run it:
 -B  => The bot's identification on Telegram without the @
 
 You can use a Telegram client to actually watch what is happening and debug it if needed. You will be prompted to enter your phone to confirm the 2FA like:
-Please enter your phone (or bot token): +COUNTRYPHONE
-Please enter the code you received: ?????
-Signed in successfully as YOURNAME
+
+`Please enter your phone (or bot token): +COUNTRYPHONE`
+
+`Please enter the code you received: ?????`
+
+`Signed in successfully as YOURNAME`
 
 We **are not responsible for the usage of this tool**, use it at your own risk. Your account can be blocked/banned from Telegram forever if you don't play by the rules !
 
