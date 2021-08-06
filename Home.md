@@ -8,19 +8,17 @@ https://core.telegram.org/api/obtaining_api_id
 
 In order to run the tool, you will need to install telethon library using pip:
 
-python3 -m pip install --upgrade telethon
+`python3 -m pip install --upgrade telethon`
 
 Once you have telethon installed, api_id and api_hash you would need to export two variables:
 
-export API_ID="your api_id here"
-export API_HASH="your api_hash here"
+`export API_ID="your api_id here"`
+`export API_HASH="your api_hash `here"
 
 Now you are ready to run it:
 
 
-python3 TBotSmasher.py -p "STRING YOU WANT TO SEND" -c "COMMAND IF ANY" -t 5 -b BOTHANDLE
-
-python3 TBotSmasher.py -p "2314" -c "/register" -t 5 -b NotWebButGoat 
+`python3 TBotSmasher.py -p "STRING YOU WANT TO SEND" -c "COMMAND IF ANY" -t 5 -b BOTHANDLE`
 
 
 -t  => It is the time the script will wait for potential response from the chat after sending the payload.
@@ -29,6 +27,7 @@ python3 TBotSmasher.py -p "2314" -c "/register" -t 5 -b NotWebButGoat
 -B  => The bot's identification on Telegram without the @
 
 
+We **are not responsible for the usage of this tool**, use it at your own risk. Your account can be blocked/banned from Telegram forever if you don't play by the rules !
 
 
 
