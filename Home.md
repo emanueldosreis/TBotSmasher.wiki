@@ -1,4 +1,4 @@
-Welcome to the TBotSmasher wiki!
+# Welcome to the TBotSmasher wiki!
 
 Hi everyone, just some information on how to use this tool. This is a very initial version which can be used to send strings/payloads to a Telegram Bot. 
 
