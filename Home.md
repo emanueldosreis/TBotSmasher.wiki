@@ -23,9 +23,10 @@ Now you are ready to run it:
 
 -t  => It is the time the script will wait for potential response from the chat after sending the payload.
 -p  => The payload or string you want to send to the Telegram bot.
--c  => Command, it will be used to compose the string sent to the bot like: ./COMMAND STRING INFORMED USING -P
+-c  => Command, it will be used to compose the string sent to the bot.
 -B  => The bot's identification on Telegram without the @
 
+You can use a Telegram client to actually watch what is happening and debug it if needed.
 
 We **are not responsible for the usage of this tool**, use it at your own risk. Your account can be blocked/banned from Telegram forever if you don't play by the rules !
 
