@@ -13,7 +13,7 @@ In order to run the tool, you will need to install telethon library using pip:
 Once you have telethon installed, api_id and api_hash you would need to export two variables:
 
 `export API_ID="your api_id here"`
-`export API_HASH="your api_hash `here"
+`export API_HASH="your api_hash here"`
 
 Now you are ready to run it:
 
