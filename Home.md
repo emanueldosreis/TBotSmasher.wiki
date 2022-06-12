@@ -27,7 +27,7 @@ Now you are ready to run it:
 
 -c  => Command, it will be used to compose the string sent to the bot.
 
--B  => The bot's identification on Telegram without the @
+-b  => The bot's identification on Telegram without the @
 
 You can use a Telegram client to actually watch what is happening and debug it if needed. You will be prompted to enter your phone to confirm the 2FA like:
 
